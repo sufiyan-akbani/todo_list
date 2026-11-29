@@ -2,7 +2,7 @@
 
 A full-stack task management web application built with **React**, **Redux**, and **Firebase**, featuring user authentication, profile management, and complete CRUD operations for personal todos.
 
-🔗 **Live Demo:** [https://todo-list-sufi.vercel.app/](https://todo-list-sufi.vercel.app/)
+🔗 **Live Demo:** [https://todo-list-sufi.vercel.app](https://todo-list-sufi.vercel.app)
 
 ---
 
