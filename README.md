@@ -1,70 +1,93 @@
-# Getting Started with Create React App
+# Todo List Web Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack task management web application built with **React**, **Redux**, and **Firebase**, featuring user authentication, profile management, and complete CRUD operations for personal todos.
 
-## Available Scripts
+🔗 **Live Demo:** [https://todo-list-sufi.vercel.app/](https://todo-list-sufi.vercel.app/)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **User Authentication:** Sign up, log in, and manage user sessions via Firebase Authentication (`SignUp.js`, `Login.js`, `authAction.js`).
+- **State Management:** Centralized state handling for authentication and todo items using Redux (`store.js`, `authReducer.js`, `todoSlice.js`)[cite: 1].
+- **Task Management (CRUD):**
+  - Create new todos (`CreateTodo.js`)[cite: 1]
+  - View and manage all tasks (`Todos.js`, `Todo.js`)[cite: 1]
+  - Edit existing tasks (`EditToDo.js`)[cite: 1]
+  - Delete tasks with confirmation (`DeleteToDo.js`)[cite: 1]
+- **User Profile & Navigation:** Dedicated profile view (`Profile.js`), shared navigation layout (`Header.js`, `SharedHeader.js`), reusable modals (`Model.js`), and custom 404 error handling (`Error.js`)[cite: 1].
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Frontend:** React, HTML5, CSS3[cite: 1]
+- **State Management:** Redux / Redux Toolkit (`todoSlice.js`, `authReducer.js`)[cite: 1]
+- **Backend & Auth:** Firebase (`firebase.js`, `firebaseConfig.js`)[cite: 1]
+- **Deployment:** Vercel
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📁 Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```text
+todo_list/
+├── public/
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── manifest.json
+│   └── robots.txt
+├── src/
+│   ├── action/
+│   │   └── authAction.js        # Authentication action creators
+│   ├── assets/
+│   │   ├── css/                 # Application stylesheets (App.css, index.css, footer.css)
+│   │   └── img/                 # Static images and 404 illustration
+│   ├── components/
+│   │   ├── DeleteToDo.js        # Todo deletion handler/modal
+│   │   ├── EditToDo.js          # Todo editing component
+│   │   ├── Header.js            # Top navigation bar
+│   │   ├── Model.js             # Reusable modal component
+│   │   ├── Profile.js           # User profile component
+│   │   └── Todo.js              # Individual todo item card/row
+│   ├── pages/
+│   │   ├── AboutUs.js           # About page
+│   │   ├── CreateTodo.js        # Page/form to add a new todo
+│   │   ├── Error.js             # 404 Not Found page
+│   │   ├── Home.js              # Landing / home page
+│   │   ├── Login.js             # User login page
+│   │   ├── SharedHeader.js      # Shared layout wrapper with header
+│   │   ├── SignUp.js            # User registration page
+│   │   └── Todos.js             # Main todo list dashboard
+│   ├── store/
+│   │   ├── authReducer.js       # Authentication state reducer
+│   │   ├── store.js             # Redux store configuration
+│   │   └── todoSlice.js         # Redux slice for todo state & operations
+│   ├── utils/
+│   │   ├── common.js            # Shared helper utilities
+│   │   ├── firebase.js          # Firebase initialization
+│   │   ├── firebaseConfig.js    # Firebase project configuration
+│   │   └── messages.js          # Validation and UI feedback messages
+│   ├── App.js                   # Root application component & routing
+│   └── index.js                 # Application entry point
+├── .env                         # Environment variables
+├── .gitignore
+└── package.json
+```[cite: 1]
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🚀 Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Prerequisites
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- **Node.js** (v16 or higher recommended)
+- **npm** or **yarn**
+- A **Firebase** project with Authentication and Firestore/Database enabled[cite: 1]
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Installation
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/sufiyan-akbani/todo_list.git](https://github.com/sufiyan-akbani/todo_list.git)
+   cd todo_list
