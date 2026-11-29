@@ -9,21 +9,21 @@ A full-stack task management web application built with **React**, **Redux**, an
 ## ✨ Features
 
 - **User Authentication:** Sign up, log in, and manage user sessions via Firebase Authentication (`SignUp.js`, `Login.js`, `authAction.js`).
-- **State Management:** Centralized state handling for authentication and todo items using Redux (`store.js`, `authReducer.js`, `todoSlice.js`)[cite: 1].
+- **State Management:** Centralized state handling for authentication and todo items using Redux (`store.js`, `authReducer.js`, `todoSlice.js`).
 - **Task Management (CRUD):**
-  - Create new todos (`CreateTodo.js`)[cite: 1]
-  - View and manage all tasks (`Todos.js`, `Todo.js`)[cite: 1]
-  - Edit existing tasks (`EditToDo.js`)[cite: 1]
-  - Delete tasks with confirmation (`DeleteToDo.js`)[cite: 1]
-- **User Profile & Navigation:** Dedicated profile view (`Profile.js`), shared navigation layout (`Header.js`, `SharedHeader.js`), reusable modals (`Model.js`), and custom 404 error handling (`Error.js`)[cite: 1].
+  - Create new todos (`CreateTodo.js`)
+  - View and manage all tasks (`Todos.js`, `Todo.js`)
+  - Edit existing tasks (`EditToDo.js`)
+  - Delete tasks with confirmation (`DeleteToDo.js`)
+- **User Profile & Navigation:** Dedicated profile view (`Profile.js`), shared navigation layout (`Header.js`, `SharedHeader.js`), reusable modals (`Model.js`), and custom 404 error handling (`Error.js`).
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** React, HTML5, CSS3[cite: 1]
-- **State Management:** Redux / Redux Toolkit (`todoSlice.js`, `authReducer.js`)[cite: 1]
-- **Backend & Auth:** Firebase (`firebase.js`, `firebaseConfig.js`)[cite: 1]
+- **Frontend:** React, HTML5, CSS3
+- **State Management:** Redux / Redux Toolkit (`todoSlice.js`, `authReducer.js`)
+- **Backend & Auth:** Firebase (`firebase.js`, `firebaseConfig.js`)
 - **Deployment:** Vercel
 
 ---
@@ -73,7 +73,7 @@ todo_list/
 ├── .env                         # Environment variables
 ├── .gitignore
 └── package.json
-```[cite: 1]
+```
 
 ---
 
@@ -83,7 +83,7 @@ todo_list/
 
 - **Node.js** (v16 or higher recommended)
 - **npm** or **yarn**
-- A **Firebase** project with Authentication and Firestore/Database enabled[cite: 1]
+- A **Firebase** project with Authentication and Firestore/Database enabled
 
 ### Installation
 
